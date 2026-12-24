@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "html-to-text": "^10.0.0",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "node-html-markdown": "^2.0.0"
   },
   "prettier": {
